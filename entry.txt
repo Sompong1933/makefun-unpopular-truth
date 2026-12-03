@@ -1,0 +1,1 @@
+Autocorrect no longer fixes your typos — it has studied them for so long that it now corrects your correct words into your mistakes.
